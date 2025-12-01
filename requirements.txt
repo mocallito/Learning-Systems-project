@@ -1,0 +1,7 @@
+numpy
+opencv-python
+scikit-image
+torchsummary
+torch
+torchvision
+nvidia-cudnn-cu12~=8.9
